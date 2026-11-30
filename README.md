@@ -75,10 +75,6 @@
   <img src="https://streak-stats.demolab.com?user=Joacazzz&hide_border=true&background=1A1A1A&ring=D32F2F&fire=D32F2F&currStreakLabel=D32F2F&currStreakNum=E0E0E0&sideLabels=E0E0E0&sideNums=E0E0E0&dates=9E9E9E" alt="Sequência de contribuições de Joaquim" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/D32F2F/Joacazzz" width="100%" alt="Mapa de contribuições de Joaquim no GitHub" />
-</p>
-
 <br />
 
 <p align="center"><a href="mailto:bjoaquim242@gmail.com"><img src="https://img.shields.io/badge/VAMOS_TIRAR_SUA_IDEIA_DO_PAPEL%3F-D32F2F?style=for-the-badge" alt="Vamos tirar sua ideia do papel?" /></a></p>
