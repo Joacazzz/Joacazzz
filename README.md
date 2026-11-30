@@ -76,7 +76,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Joacazzz&bg_color=1A1A1A&color=E0E0E0&line=D32F2F&point=FFFFFF&area=true&area_color=D32F2F&hide_border=true" width="100%" alt="Gráfico de atividade de Joaquim no GitHub" />
+  <img src="https://ghchart.rshah.org/D32F2F/Joacazzz" width="100%" alt="Mapa de contribuições de Joaquim no GitHub" />
 </p>
 
 <br />
