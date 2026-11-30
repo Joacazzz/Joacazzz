@@ -20,16 +20,6 @@
 
 <br />
 
-<h2 align="center">Sobre mim</h2>
-
-<p align="center">
-  Estudante de computação e desenvolvedor full-stack.<br>
-  Desenvolvo ferramentas para operações de serviço público, da API ao deploy,<br>
-  com foco em estabilidade, automação e manutenção simples.
-</p>
-
-<br />
-
 <h2 align="center">Ferramentas de Trabalho</h2>
 
 <p align="center"><sub>BACK-END &amp; DADOS</sub></p>
@@ -70,6 +60,23 @@
   <a href="https://github.com/Joacazzz?tab=repositories&q=iot"><strong>Controlador IoT</strong></a><br>
   Micro-servidor em ESP32 rodando Vite + SQLite, com gestão em tempo real.<br>
   <sub>ESP32 · Vite · SQLite · Embarcados</sub>
+</p>
+
+<br />
+
+<h2 align="center">Atividade no GitHub</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Joacazzz&show_icons=true&hide_border=true&bg_color=1A1A1A&title_color=D32F2F&icon_color=D32F2F&text_color=E0E0E0&rank_icon=github" height="165" alt="Estatísticas do GitHub de Joaquim" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joacazzz&layout=compact&langs_count=8&hide_border=true&bg_color=1A1A1A&title_color=D32F2F&text_color=E0E0E0" height="165" alt="Linguagens mais usadas por Joaquim" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Joacazzz&hide_border=true&background=1A1A1A&ring=D32F2F&fire=D32F2F&currStreakLabel=D32F2F&currStreakNum=E0E0E0&sideLabels=E0E0E0&sideNums=E0E0E0&dates=9E9E9E" alt="Sequência de contribuições de Joaquim" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Joacazzz&bg_color=1A1A1A&color=E0E0E0&line=D32F2F&point=FFFFFF&area=true&area_color=D32F2F&hide_border=true" width="100%" alt="Gráfico de atividade de Joaquim no GitHub" />
 </p>
 
 <br />
